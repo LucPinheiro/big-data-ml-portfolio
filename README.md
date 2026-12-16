@@ -14,7 +14,6 @@ Cada proyecto aborda problemas reales de negocio utilizando procesamiento distri
 * **Orquestación & DevOps:** Docker, Apache Airflow, GitHub Actions
 
 ---
-
 ## 🚀 Proyectos Destacados
 
 | Proyecto | Descripción | Tecnologías Clave | Enlace |
@@ -23,6 +22,7 @@ Cada proyecto aborda problemas reales de negocio utilizando procesamiento distri
 | **02. Detección de Anomalías en Telemetría IoT** | Ingesta de flujos en tiempo real desde sensores y detección automática de fallos mediante aprendizaje no supervisado. | `Kafka` `Isolation Forest` `Docker` | [Ver proyecto](./02-iot-telemetry-anomaly-detection/) |
 | **03. Motor de Recomendación Musical** | Sistema híbrido de recomendación entrenado con datasets masivos de características de audio y metadatos. | `Polars` `PyTorch` `Implicit` | [Ver proyecto](./03-music-recommendation-engine/) |
 | **04. Scouting Deportivo y Valoración** | Segmentación de perfiles de jugadores y predicción de proyección mediante análisis estadístico y clustering. | `DuckDB` `Scikit-Learn` `SHAP` | [Ver proyecto](./04-sports-scouting-clustering/) |
+| **05. Enterprise Data Engineering & ETL Platform** | Plataforma de ingeniería de datos empresariales con pipelines ETL automatizados, orquestación de procesos, procesamiento distribuido de millones de registros, arquitectura Medallion (Bronze, Silver y Gold), Data Lake, Data Warehouse y validación de calidad de datos. | `Apache Airflow` `PySpark` `PostgreSQL` `MinIO` `Parquet` `dbt` `Great Expectations` `Docker` | [Ver proyecto](./05-enterprise-etl-data-pipeline/) |
 
 ---
 
